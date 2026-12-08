@@ -251,7 +251,7 @@ function createDefaultMultimediaLaborItems(): SystemLaborItem[] {
     {
       id: createCustomSlotId(),
       label: "Multimedya \u0130\u015f\u00e7ili\u011fi",
-      amountTry: 1500,
+      amountTry: 2500,
       sortOrder: 0,
     },
   ];
